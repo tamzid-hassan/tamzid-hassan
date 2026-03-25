@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Tamzid Hassan! 👋
 
-<!--
-**tamzid-hassan/tamzid-hassan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Web Developer | Master of IT @ Flinders University**
 
-Here are some ideas to get you started:
+I am an experienced software developer with over 4 years of enterprise experience building robust web applications and digital assets for global brands. Currently, I am completing my Master of IT in Adelaide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+* **Front-End:** React, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, GSAP
+* **Back-End:** C#, ASP.NET MVC, RESTful APIs
+* **Databases:** MSSQL, MySQL, Appwrite
+* **CMS & Cloud:** Azure, Adobe Experience Manager (AEM), WordPress
+
+### 🚀 What I'm currently working on
+* Completing my Master of Information Technology at Flinders University.
+* Building full-stack React applications to solve real-world problems.
+
+### 📫 Let's Connect!
+* [LinkedIn](https://www.linkedin.com/in/tamzid-hassan01/)
+*[Portfolio Website]((tamzidhassan.dev))
+* Email: iamtamzid96@gmail.com
